@@ -7,14 +7,14 @@ first apply the script in your module like below.
 apply from: '../baselibrary/scripts/dependencies.gradle'
 
 and the add the required dependencies like below,
-    implementation AndroidSupport.Support
-    implementation AndroidSupport.Design
-    implementation AndroidSupport.Gson
-    implementation AndroidSupport.MultiDex
-    implementation AndroidSupport.ConstraintLayout
-    implementation RxJava
-    implementation Network.Retrofit
-    implementation ImageLoader.Fresco
+* implementation AndroidSupport.Support
+* implementation AndroidSupport.Design
+* implementation AndroidSupport.Gson
+* implementation AndroidSupport.MultiDex
+* implementation AndroidSupport.ConstraintLayout
+* implementation RxJava
+* implementation Network.Retrofit
+* implementation ImageLoader.Fresco
 
 ## Implement base classes.
 1. BaseActivity.
